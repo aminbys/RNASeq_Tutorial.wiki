@@ -4,5 +4,5 @@ Here I try to explain step by step how to analyse RNA-seq data. I will use illum
 ### Step-By-Step Walkthrough
 As you may guess, there are many steps that need to be taken cared of. These steps are as follows:
 
-1. Download data (from NCBI's Sequence Read Archives).
+1. [Download data (from NCBI's Sequence Read Archives)](https://github.com/aminbys/RNASeq_Tutorial/wiki/1.-Download-data).
 
