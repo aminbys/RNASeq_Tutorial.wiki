@@ -63,3 +63,18 @@ cd samtools-1.3.1
 make
 ./samtools
 ```
+
+- Install bam-readcount
+```
+cd $RNA_HOME/tools/
+mkdir git
+cd git
+git clone --recursive git://github.com/genome/bam-readcount.git
+cd $RNA_HOME/tools/
+mkdir bam-readcount
+cd bam-readcount
+export SAMTOOLS_ROOT=$RNA_HOME/tools/samtools-1.3.1
+cmake $RNA_HOME/tools/git/bam-readcount
+make
+./bin/bam-readcount
+```
