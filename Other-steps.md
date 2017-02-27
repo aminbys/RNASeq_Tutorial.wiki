@@ -25,13 +25,19 @@ export RNA_ALIGN_DIR=$RNA_HOME/alignments/hisat2
 ```
 
 ### Install softwares
-install zlib
+- Install zlib
 
 ```
 sudo apt-get install zlib1g-dev
 ```
 
-install samtools
+- Install ncurses
+
+```
+sudo apt-get install libncurses5-dev libncursesw5-dev
+```
+
+- Install samtools
 
 ```
 cd $RNA_HOME/tools/
