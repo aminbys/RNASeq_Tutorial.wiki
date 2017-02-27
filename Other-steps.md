@@ -25,3 +25,20 @@ export RNA_ALIGN_DIR=$RNA_HOME/alignments/hisat2
 ```
 
 ### Install softwares
+install zlib
+
+```
+sudo apt-get install zlib1g-dev
+```
+
+install samtools
+
+```
+cd $RNA_HOME/tools/
+wget https://github.com/samtools/samtools/releases/download/1.3.1/samtools-1.3.1.tar.bz2
+bunzip2 samtools-1.3.1.tar.bz2
+tar -xvf samtools-1.3.1.tar
+cd samtools-1.3.1
+make
+./samtools
+```
