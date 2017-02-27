@@ -59,6 +59,11 @@ sudo apt install python-pip
 pip install --user numpy
 ```
 
+- Install JRE
+```
+sudo apt install default-jre
+```
+
 - Install samtools
 ```
 cd $RNA_HOME/tools/
