@@ -53,6 +53,11 @@ sudo apt-get install git
 sudo apt install cmake
 ```
 
+- Install python-pip
+```
+sudo apt install python-pip
+```
+
 - Install samtools
 ```
 cd $RNA_HOME/tools/
