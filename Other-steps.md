@@ -122,3 +122,13 @@ python setup.py install --user
 chmod +x scripts/htseq-count
 ./scripts/htseq-count
 ```
+
+- Install FastQC
+```
+cd $RNA_HOME/tools/
+wget http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.5.zip
+unzip fastqc_v0.11.5.zip
+cd FastQC/
+chmod 755 fastqc
+./fastqc --help
+```
