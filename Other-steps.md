@@ -111,3 +111,14 @@ tar -xzvf gffcompare-0.9.8.Linux_x86_64.tar.gz
 cd gffcompare-0.9.8.Linux_x86_64
 ./gffcompare
 ```
+
+- Install htseq counts
+```
+cd $RNA_HOME/tools/
+wget --no-check-certificate https://pypi.python.org/packages/source/H/HTSeq/HTSeq-0.6.1p1.tar.gz
+tar -zxvf HTSeq-0.6.1p1.tar.gz
+cd HTSeq-0.6.1p1/
+python setup.py install --user
+chmod +x scripts/htseq-count
+./scripts/htseq-count
+```
