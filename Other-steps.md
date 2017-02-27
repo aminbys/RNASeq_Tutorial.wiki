@@ -21,3 +21,5 @@ export RNA_REF_FASTA=$RNA_REF_INDEX.fa
 export RNA_REF_GTF=$RNA_REF_INDEX.gtf
 export RNA_ALIGN_DIR=$RNA_HOME/alignments/hisat2
 ```
+
+3. Install softwares
