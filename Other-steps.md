@@ -24,6 +24,12 @@ export RNA_REF_GTF=$RNA_REF_INDEX.gtf
 export RNA_ALIGN_DIR=$RNA_HOME/alignments/hisat2
 ```
 
+## Update the apt-get list
+
+```
+sudo apt-get update
+```
+
 ### Install softwares
 - Install zlib
 
@@ -35,6 +41,11 @@ sudo apt-get install zlib1g-dev
 
 ```
 sudo apt-get install libncurses5-dev libncursesw5-dev
+```
+
+- Install git
+```
+sudo apt-get install git
 ```
 
 - Install samtools
