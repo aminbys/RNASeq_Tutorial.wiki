@@ -1,4 +1,21 @@
 These are steps that needs to be done.
 
 0. [Install guest addition for linux] (http://blog.nostopbutton.com/2013/08/24/setup-copy-and-paste-between-os-x-and-linux-virtualbox/)
-0. [Prepare environment] (https://github.com/griffithlab/rnaseq_tutorial/wiki/Environment)
+0. [Prepare environment] (https://github.com/griffithlab/rnaseq_tutorial/wiki/Environment):
+
+```
+mkdir -p ~/workspace/rnaseq/
+```
+
+Save all paths in ~/.bashrc
+
+```
+export RNA_HOME=~/workspace/rnaseq
+export RNA_DATA_DIR=$RNA_HOME/data
+export RNA_DATA_TRIM_DIR=$RNA_DATA_DIR/trimmed
+export RNA_REFS_DIR=$RNA_HOME/refs
+export RNA_REF_INDEX=$RNA_REFS_DIR/chr22_with_ERCC92
+export RNA_REF_FASTA=$RNA_REF_INDEX.fa
+export RNA_REF_GTF=$RNA_REF_INDEX.gtf
+export RNA_ALIGN_DIR=$RNA_HOME/alignments/hisat2
+```
