@@ -53,9 +53,10 @@ sudo apt-get install git
 sudo apt install cmake
 ```
 
-- Install python-pip
+- Install python-pip and numpy
 ```
 sudo apt install python-pip
+pip install --user numpy
 ```
 
 - Install samtools
