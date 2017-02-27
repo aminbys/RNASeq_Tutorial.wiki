@@ -132,3 +132,10 @@ cd FastQC/
 chmod 755 fastqc
 ./fastqc --help
 ```
+
+- Install Picard
+```
+cd $RNA_HOME/tools/
+wget https://github.com/broadinstitute/picard/releases/download/2.6.0/picard.jar -O picard.jar
+java -jar $RNA_HOME/tools/picard.jar
+```
