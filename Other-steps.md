@@ -27,18 +27,18 @@ export RNA_ALIGN_DIR=$RNA_HOME/alignments/hisat2
 ## Update the apt-get list
 
 ```
-sudo apt-get update
+sudo apt-get update        # Fetches the list of available updates
+sudo apt-get upgrade       # Strictly upgrades the current packages
+sudo apt-get dist-upgrade  # Installs updates (new ones)
 ```
 
 ### Install softwares
 - Install zlib
-
 ```
 sudo apt-get install zlib1g-dev
 ```
 
 - Install ncurses
-
 ```
 sudo apt-get install libncurses5-dev libncursesw5-dev
 ```
@@ -49,7 +49,6 @@ sudo apt-get install git
 ```
 
 - Install samtools
-
 ```
 cd $RNA_HOME/tools/
 wget https://github.com/samtools/samtools/releases/download/1.3.1/samtools-1.3.1.tar.bz2
