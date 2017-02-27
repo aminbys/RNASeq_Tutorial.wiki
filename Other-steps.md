@@ -83,3 +83,30 @@ cmake $RNA_HOME/tools/git/bam-readcount
 make
 ./bin/bam-readcount
 ```
+
+- Install HiSat2
+```
+cd $RNA_HOME/tools/
+wget ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat2/downloads/hisat2-2.0.4-Linux_x86_64.zip
+unzip hisat2-2.0.4-Linux_x86_64.zip
+cd hisat2-2.0.4
+./hisat2
+```
+
+- Install StringTie
+```
+cd $RNA_HOME/tools/
+wget http://ccb.jhu.edu/software/stringtie/dl/stringtie-1.3.0.Linux_x86_64.tar.gz
+tar -xzvf stringtie-1.3.0.Linux_x86_64.tar.gz
+cd stringtie-1.3.0.Linux_x86_64
+./stringtie
+```
+
+- Install gffcompare
+```
+cd $RNA_HOME/tools/
+wget http://ccb.jhu.edu/software/stringtie/dl/gffcompare-0.9.8.Linux_x86_64.tar.gz
+tar -xzvf gffcompare-0.9.8.Linux_x86_64.tar.gz
+cd gffcompare-0.9.8.Linux_x86_64
+./gffcompare
+```
