@@ -5,9 +5,9 @@ These are steps that needs to be done.
 
    Make a dir for working directory
 
-```
-mkdir -p ~/workspace/rnaseq/
-```
+   ```
+   mkdir -p ~/workspace/rnaseq/
+   ```
 
 Save all paths in ~/.bashrc
 
