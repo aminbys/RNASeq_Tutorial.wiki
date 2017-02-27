@@ -48,6 +48,11 @@ sudo apt-get install libncurses5-dev libncursesw5-dev
 sudo apt-get install git
 ```
 
+- Install cmake
+```
+sudo apt install cmake
+```
+
 - Install samtools
 ```
 cd $RNA_HOME/tools/
