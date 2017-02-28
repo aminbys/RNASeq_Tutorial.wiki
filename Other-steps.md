@@ -69,6 +69,13 @@ sudo apt install default-jre
 sudo apt-get install gfortran
 ```
 
+- Install X-Windows, Aptitude and readline
+```
+sudo apt-get install xorg-dev
+sudo apt-get install aptitude
+sudo aptitude install libreadline-dev
+```
+
 - Install samtools
 ```
 cd $RNA_HOME/tools/
