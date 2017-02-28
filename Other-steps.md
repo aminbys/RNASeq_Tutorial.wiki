@@ -166,3 +166,16 @@ cd flexbar_v2.5_linux64
 export LD_LIBRARY_PATH=$RNA_HOME/tools/flexbar_v2.5_linux64:$LD_LIBRARY_PATH
 ./flexbar
 ```
+
+- Install R
+```
+cd $RNA_HOME/tools/
+export R_LIBS=
+wget https://cran.r-project.org/src/base/R-3/R-3.2.3.tar.gz
+tar -zxvf R-3.2.3.tar.gz
+cd R-3.2.3
+./configure --prefix=$RNA_HOME/tools/R-3.2.3/
+make
+make install
+./bin/Rscript
+```
