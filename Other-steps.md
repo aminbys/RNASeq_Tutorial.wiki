@@ -14,6 +14,7 @@ mkdir -p ~/workspace/rnaseq/
 Save all paths in ~/.bashrc
 
 ```
+PATH=$PATH:~/bin/
 export RNA_HOME=~/workspace/rnaseq
 export RNA_DATA_DIR=$RNA_HOME/data
 export RNA_DATA_TRIM_DIR=$RNA_DATA_DIR/trimmed
@@ -179,3 +180,11 @@ make
 make install
 ./bin/Rscript
 ```
+
+- Install R packages (run these in the R environment)
+```
+R
+install.packages(c("devtools","dplyr","gplots","ggplot2"),repos="http://cran.us.r-project.org")
+source("http://bioconductor.org/biocLite.R")
+biocLite(c("genefilter","ballgown","edgeR"))
+quit(save="no")
