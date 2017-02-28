@@ -64,6 +64,11 @@ pip install --user numpy
 sudo apt install default-jre
 ```
 
+- Install Fortran compiler
+```
+sudo apt-get install gfortran
+```
+
 - Install samtools
 ```
 cd $RNA_HOME/tools/
